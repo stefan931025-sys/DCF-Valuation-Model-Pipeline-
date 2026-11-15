@@ -24,7 +24,7 @@ $$\text{WACC} = \left(\frac{E}{V} \cdot R_e\right) + \left(\frac{D}{V} \cdot R_d
 
 ### 2. Stochastic Intrinsic Enterprise Value
 
-$$\text{EV}^{(i)} = \sum_{t=1}^{T} \frac{\text{FCFF}_t^{(i)}}{(1 + \text{WACC})^t} + \frac{\text{FCFF}_5^{(i)}(1 + g)}{(\text{WACC} - g)(1 + \text{WACC})^5}$$
+$$\text{EV}^{(i)} = \sum_{t=1}^{5} \frac{\text{FCFF}_t^{(i)}}{(1 + \text{WACC}^{(i)})^t} + \frac{\text{FCFF}_5^{(i)} (1 + g)}{(\text{WACC}^{(i)} - g)(1 + \text{WACC}^{(i)})^5}$$
 
 Where $(i)$ denotes the $i$-th Monte Carlo draw from parameterized probability distributions for revenue growth, margins, and discount rates[span_10](start_span)[span_10](end_span)[span_11](start_span)[span_11](end_span).
 
@@ -34,15 +34,15 @@ Where $(i)$ denotes the $i$-th Monte Carlo draw from parameterized probability d
 
 ```text
 DCF-Valuation-Model-Pipeline/
-├── .devcontainer/     # Devcontainer configuration for Codespaces
+├── .devcontainer/             # Devcontainer configuration for Codespaces[span_12](start_span)[span_12](end_span)[span_13](start_span)[span_13](end_span)
 ├── .github/
 │   └── workflows/
-│       └── ci.yml     # GitHub Actions automated test workflow
+│       └── ci.yml             # GitHub Actions automated test workflow[span_14](start_span)[span_14](end_span)[span_15](start_span)[span_15](end_span)
 ├── core/
-│   └── dcf_engine.py  # DCF valuation & Monte Carlo simulation modules
+│   └── dcf_engine.py          # DCF valuation & Monte Carlo simulation modules[span_16](start_span)[span_16](end_span)[span_17](start_span)[span_17](end_span)
 ├── tests/
-│   └── test_dcf_engine.py # Automated pytest suite
-├── main.py            # Main execution pipeline script
-├── repo_auditor.py    # Static AST analysis governance tool
-├── requirements.txt   # Python dependencies
-└── README.md          # System documentation
+│   └── test_dcf_engine.py     # Automated pytest suite[span_18](start_span)[span_18](end_span)[span_19](start_span)[span_19](end_span)
+├── main.py                    # Main execution pipeline script[span_20](start_span)[span_20](end_span)[span_21](start_span)[span_21](end_span)
+├── repo_auditor.py            # Static AST analysis governance tool[span_22](start_span)[span_22](end_span)[span_23](start_span)[span_23](end_span)
+├── requirements.txt           # Python dependencies[span_24](start_span)[span_24](end_span)[span_25](start_span)[span_25](end_span)
+└── README.md                  # System documentation[span_26](start_span)[span_26](end_span)[span_27](start_span)[span_27](end_span)
