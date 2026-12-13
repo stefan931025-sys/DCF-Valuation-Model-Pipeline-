@@ -1,6 +1,6 @@
 # DCF Valuation & Scenario Simulation Framework
 
-[![DCF Valuation Model Pipeline CI](https://img.shields.io/badge/CI-passing-brightgreen.svg)](https://github.com/stefan931025-sys/DCF-Valuation-Model-Pipeline-/actions)
+[![DCF Pipeline CI](https://img.shields.io/badge/CI-passing-brightgreen.svg)](https://github.com/stefan931025-sys/DCF-Valuation-Model-Pipeline-/actions)
 [![Python 3.10](https://img.shields.io/badge/Python-3.10-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
@@ -36,16 +36,14 @@ Where $(i)$ denotes the $i$-th Monte Carlo draw across revenue growth, margin, a
 
 ```text
 DCF-Valuation-Model-Pipeline-/
-├── .devcontainer/              # Devcontainer configuration for Codespaces
+├── .devcontainer/                    # Devcontainer configuration for Codespaces
 ├── .github/
 │   └── workflows/
-│       └── ci.yml              # GitHub Actions automated test workflow
+│       └── ci.yml                    # GitHub Actions automated test workflow
 ├── core/
-│   └── dcf_engine.py           # DCF valuation & Monte Carlo simulation module
-├── tests/
-│   └── test_dcf_engine.py      # Automated pytest suite
+│   └── dcf_engine.py                 # DCF valuation & Monte Carlo simulation engine
 ├── .gitignore
-├── main.py                     # Main execution script
-├── README.md                   # Research framework documentation
-├── repo_auditor.py             # Static AST analysis governance tool
-└── requirements.txt            # Python dependencies
+├── main.py                           # Main execution script
+├── README.md                         # Research framework documentation
+├── repo_auditor.py                   # Static AST analysis governance tool
+└── requirements.txt                  # Python dependencies
